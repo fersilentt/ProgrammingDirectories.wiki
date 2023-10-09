@@ -56,7 +56,13 @@ pipenv install py2app
 pipenv install PyQt5
 ```
 
-6. We start the application
+6. Installing the validators module
+
+```
+pipenv install validators
+```
+
+7. We start the application
 
 ```
 python src/app.py
