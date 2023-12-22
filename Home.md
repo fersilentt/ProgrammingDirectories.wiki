@@ -73,7 +73,7 @@ python src/app.py
 1. We create the executable to build our application with **py2applet**.
 
 ```
-py2applet --make-setup LanguageDictionary.py resources/language-dictionary.icns
+py2applet --make-setup Programming\ Directories.py resources/main_icon.icns
 ```
 
 2. We build the application, so that it creates the .app file
