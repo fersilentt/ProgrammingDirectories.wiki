@@ -37,6 +37,12 @@ pipenv shell
 
 * *Also if we exit our virtual environment we can to re-activate it with the previous command*.
 
+* *If we do not want to install module by module, we execute the following command once the virtual environment has been activated*.
+
+```
+pipenv install --dev
+```
+
 
 3. Installing the SQAlchemy module
 
