@@ -68,7 +68,13 @@ pipenv install PyQt5
 pipenv install validators
 ```
 
-7. We start the application
+7. Installing the requests module
+
+```
+pipenv install requests
+```
+
+8. We start the application
 
 ```
 python src/app.py
