@@ -8,16 +8,18 @@
 
 1. To build this project we must have Python 3.8 installed.
 
-2. We must have installed "pip 3" of "python 3", according to the operating system where we are. 
+2. The python version and venv are created with pyenv
 
-6. To start our project we execute the commands in section **[Commands used](#Commands-used)**
+3. To build the project, we execute the commands in section **[Commands used](#Commands-used)**
 
 ---
 
 #### Commands used
 
 1. To install all the modules run
-
+```
+source venv/bin/activate
+```
 ```
 pip install -r requirements.txt 
 ```
@@ -47,10 +49,10 @@ pip install py2app
 
 
 
-8. We start the application
+3. We start the application
 
 ```
-python src/app.py
+python src/view/py/main.py
 ```
 
 #### Commands to create icon in MacOS
