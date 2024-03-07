@@ -10,69 +10,42 @@
 
 2. We must have installed "pip 3" of "python 3", according to the operating system where we are. 
 
-3. We must have installed "pipenv" of "python 3", according to the operating system where we are. 
-   
-4. This project is created with the ORM SQAlchemy
-
 6. To start our project we execute the commands in section **[Commands used](#Commands-used)**
 
 ---
 
 #### Commands used
 
-1. We are going to execute the following commands inside the folder of our project
-
-2. We create and activate our **pipenv** environment, inside the directory directory of our project using the following command
+1. To install all the modules run
 
 ```
-pipenv shell
-```
-* *If pipenv has been activated, it should show us as follows
-   the path to our project and it will create a file called **Pipfile***.
-
-
-```
-(project_name)$
-```
-
-* *Also if we exit our virtual environment we can to re-activate it with the previous command*.
-
-* *If we do not want to install module by module, we execute the following command once the virtual environment has been activated*.
-
-```
-pipenv install --dev
+pip install -r requirements.txt 
 ```
 
 
-3. Installing the SQAlchemy module
+2. To install module by module
 
 ```
-pipenv install sqlalchemy
+pip install sqlalchemy
 ```
 
-4. Installing the py2app module
-
 ```
-pipenv install py2app
+pip install pyqt5==5.15.2
 ```
 
-5. Installing the PyQt5 module
-
 ```
-pipenv install PyQt5
+pip install validators
 ```
 
-6. Installing the validators module
-
 ```
-pipenv install validators
+pip install requests
 ```
 
-7. Installing the requests module
+```
+pip install py2app
+```
 
-```
-pipenv install requests
-```
+
 
 8. We start the application
 
